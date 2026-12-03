@@ -2,7 +2,7 @@
 
 Sockets and IP addresses for Goose, after Go's `net` and `net/netip`, on
 POSIX (macOS, Linux) and Windows (Winsock). It is what gslib's http, ldap,
-dns and krb5 talk through (httpgoose and ldapgoose among them). Three modules,
+dns and krb5 talk through (goose-http and goose-ldap among them). Three modules,
 one namespace:
 
 | Module | What | Go |
@@ -12,7 +12,7 @@ one namespace:
 | `net.idna` | host names outside ASCII as `xn--` Punycode | x/net/idna's ToASCII, as cookiejar uses it |
 
 ```goose
-import net from "SorinS/netgoose@v0.9.8";
+import net from "SorinS/goose-net@v0.9.8";
 import net.ip;
 
 fn main() {

@@ -28,7 +28,7 @@
 // below. A timeout of 0 (or less) means none: read and write wait for
 // ever, dial until the OS gives up.
 //
-// http and ldap (httpgoose, ldapgoose) are packages of their own; this
+// http and ldap (goose-http, goose-ldap) are packages of their own; this
 // one, ip and idna are `net::`.
 
 namespace net;
