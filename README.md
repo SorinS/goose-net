@@ -12,7 +12,7 @@ one namespace:
 | `net.idna` | host names outside ASCII as `xn--` Punycode | x/net/idna's ToASCII, as cookiejar uses it |
 
 ```goose
-import net from "SorinS/goose-net@v0.9.9";
+import net from "SorinS/goose-net@v1.0.0";
 import net.ip;
 
 fn main() {
